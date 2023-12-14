@@ -1,3 +1,14 @@
 /
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/cb4e0d54-f147-451d-aa95-ae70cac8e18f)
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/f3ee3a08-7aff-4e4d-85a2-05ba3c997550)
+
+```
+let button_heart = document.querySelector("#heartIcon1")
+let button_heart2 = document.querySelector("#heartIcon2")
+button_heart.addEventListener('click', heartfill)
+
+function heartfill() {
+    button_heart.classList.toggle('heart-fill');
+    button_heart2.addEventListener('click', heartfill2);
+  }
+```
