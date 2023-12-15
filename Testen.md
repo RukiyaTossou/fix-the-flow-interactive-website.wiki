@@ -22,7 +22,10 @@ Je ziet een boek die je wilt toevoegen aan je lijst maar je wilt nog iets meer i
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/9636cd33-0b69-43cf-ad80-9811599efce3)
 
 
-## Hartje interactie
+## Hart interactie
+**Javascript**
+
+
 ```
 let button_heart = document.querySelector("#heartIcon1")
 let button_heart2 = document.querySelector("#heartIcon2")
