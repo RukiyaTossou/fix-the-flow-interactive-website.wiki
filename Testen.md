@@ -13,8 +13,12 @@ Meer informatie bekijken van het boek <br>
 **Scenario**<br>
 Je ziet een boek die je wilt toevoegen aan je lijst maar je wilt nog iets meer informatie krijgen over het boek. Waar gaat het boek over? 
 
-## Feedback
-Je ziet dat je een boek kan toevoegen aan je favorieten. 
+***
+
+**Feedback**
+Ik heb een gebruikers test gedaan voor de interacties van mijn website(mobile-version). Dit is mijn feedback:
+
+Je ziet dat je een boek kan toevoegen aan je favorieten door het hartje. het hartje word rood als ik er op klik, dat is wel duidelijk te zien. Als ik op een boek klik krijg je een pop up met meer informatie van het boek dus dat klopt. De pop up zou je duidelijker kunnen maken door meer informatie knop te maken. Voor de rest ziet alles er goed uit en het werkt!
 
 
 # Code testen
