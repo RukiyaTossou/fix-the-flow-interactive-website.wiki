@@ -13,7 +13,7 @@ Meer informatie bekijken van het boek <br>
 **Scenario**<br>
 Je ziet een boek die je wilt toevoegen aan je lijst maar je wilt nog iets meer informatie krijgen over het boek. Waar gaat het boek over? 
 
-# Feedback
+## Feedback
 Je ziet dat je een boek kan toevoegen aan je favorieten. 
 
 
