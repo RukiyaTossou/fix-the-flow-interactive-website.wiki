@@ -2,7 +2,7 @@
 **Taak**
 * Voeg een aanbevolen boek toe aan je favorieten lijst. 
 **scenario**
-Je bent ben een student die inlogt op de mijn.oba site op je mobiel.   
+Je bent ben een student die inlogt op de mijn.oba site op je mobiel. Je hebt de afgelopen week een boek gelezen die je erg leuk vond. Je wilt kijken of er nog meer boeken zijn die overeen komen met het boek dat je hebt uitgelezen. Zodra je een boek ziet die je leuk lijkt voeg je hem toe aan je favorieten lijst. 
 
 
 
