@@ -2,7 +2,7 @@
 **Taak**
 * Voeg een aanbevolen boek toe aan je favorieten lijst. 
 **scenario**
-Je bent ben een student die inlogt op de mijn oba site op je mobiel.  
+Je bent ben een student die inlogt op de mijn.oba site op je mobiel.   
 
 
 
