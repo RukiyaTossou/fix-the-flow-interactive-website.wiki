@@ -10,6 +10,7 @@ Je bent ben een student die inlogt op de mijn.oba site op je mobiel. Je hebt de 
 ***
 **Taak**<br>
 Meer informatie bekijken van het boek <br>
+
 **Scenario**<br>
 Je ziet een boek die je wilt toevoegen aan je lijst maar je wilt nog iets meer informatie krijgen over het boek. Waar gaat het boek over? 
 
