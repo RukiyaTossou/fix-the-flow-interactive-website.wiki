@@ -21,6 +21,15 @@ Ik heb een gebruikers test gedaan voor de interacties van mijn website(mobile-ve
 
 Je ziet dat je een boek kan toevoegen aan je favorieten door het hartje. het hartje word rood als ik er op klik, dat is wel duidelijk te zien. Als ik op een boek klik krijg je een pop up met meer informatie van het boek dus dat klopt. De pop up zou je duidelijker kunnen maken door een "meer informatie" knop te maken. Voor de rest ziet alles er goed uit en het werkt!
 
+# Zero-State test
+Ik heb de zero state test gedaan. Bij een zero-state test onderzoek je hoe goed een gebruiker door jouw website kan navigeren zonder extra instructies. De gebruikers moeten kunnen zien waar ze zich bevinden en waar ze naartoe kunnen aan de hand van je eigen website.
+Ik heb aan een mede student 3 vragen gesteld:
+1. Wat is er?
+2. Waar ben ik?
+3. Waar kan ik naartoe?  
+
+Ik heb een issue gekregen met antwoord op de vragen.
+
 
 # Code testen
 
