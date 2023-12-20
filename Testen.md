@@ -30,7 +30,7 @@ Ik heb aan een mede student 3 vragen gesteld:
 
 Ik heb een issue gekregen met antwoord op de vragen.
 Met de feedback heb een schets gemaakt met de aanpassingen. 
-![Afbeelding van WhatsApp op 2023-12-20 om 11 24 33_d14db99c](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/d6243cac-efc9-485d-a53c-bc7b1872cf0a)
+![Afbeelding van WhatsApp op 2023-12-20 om 11 24 33_153e2d43](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/aed82ec8-c2ad-42fa-829c-811be26f66c4)
 
 
 # Code testen
