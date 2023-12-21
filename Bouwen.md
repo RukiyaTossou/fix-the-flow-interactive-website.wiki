@@ -7,7 +7,16 @@
  </header>
 ```
 * De rest van de pagina bestaat uit 2 secties. De zoekbalk heb ik in een sectie gezet en de lijst met alle 'aanbevolen' boeken heb ik in een aparte sectie gezet.
-* De lijst met boeken hebben list items, de code daarvoor is voor elk item bijna het zelfde. 
+* De lijst met boeken hebben list items, de code daarvoor is voor elk item bijna het zelfde. Ik heb dus een `ul` met `li` items:
+```
+<li class="li-book"  >
+                    <button class="btn-heart"  id="heartIcon1"><i class="fas fa-heart heart-outline"></i></button>
+                    <img class="li-book-img" id="book-1" src="./image/book1 jack reacher.jpg" alt="book1">
+                    <p class="genre">
+                        De bezoeker
+                    </p>
+```
+
 * Achteraf heb ik nog een sectie toegevoegd om een popup te maken. 
 ```
  <section class="popup" id="popup1">
