@@ -28,7 +28,9 @@ Ik heb aan een mede student 3 vragen gesteld:
 2. Waar ben ik?
 3. Waar kan ik naartoe?  
 
-Ik heb een issue gekregen met antwoord op de vragen.
+Ik heb een issue gekregen met antwoord op de vragen:
+![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/f52f1bef-4fdf-4397-94d9-c713910ae82b)
+
 
 
 # Code testen
