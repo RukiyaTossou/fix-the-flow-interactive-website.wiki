@@ -1,5 +1,8 @@
 # Zero state-verbeterd
 Met de feedback van de zero state test heb een schets gemaakt met aanpassingen. Met deze aanpassingen is het voor gebruikers duidelijk waar ze zich bevinden op de pagina. 
+
+Zero state test : https://github.com/RukiyaTossou/fix-the-flow-interactive-website/wiki/Testen#zero-state-test
+
 ![Afbeelding van WhatsApp op 2023-12-20 om 11 24 33_153e2d43](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/aed82ec8-c2ad-42fa-829c-811be26f66c4)
 
 
