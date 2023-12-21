@@ -1,4 +1,6 @@
 # inspiratie
+
+Voordat ik aan een nieuw ontwerp begon heb ik andere websites bekeken die boeken uitlenen of verkopen. Dit heb ik als inspiratie genomen en zo mijn eigen ontwerp gemaakt. 
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/854ff5f5-6d71-43fd-a99c-d11227ce9dca)
 
 # Figma schets
