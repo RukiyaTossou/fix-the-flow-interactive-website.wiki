@@ -51,6 +51,7 @@ Ik heb een issue gekregen met antwoord op de vragen:
 ## Hart interactie
 **Javascript**
 
+Beide hartjes worden rood als ik op 1 klik. Dus mijn functie werkt nog neit helemaal 
 
 ```
 let button_heart = document.querySelector("#heartIcon1")
