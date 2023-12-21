@@ -6,11 +6,11 @@ Voordat ik aan een nieuw ontwerp begon heb ik andere websites bekeken die boeken
 # Figma schets
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/99e4359a-be42-411a-ab80-4862392ffc5c)
 ## Wire-flow
-Scherm 1 is de home pagina, de interactie is dat de gebruiker op het hartje kan klikken. Op het volgende scherm word het hartje rood de gebruiker weet dan dat het boek is toegevoegd aan de lijst. Scherm 3 zie je een popup van een leeslijst met boeken. De interactie is dat je weer op het kruisje drukt om de lijst weer te laten verdwijnen. De pijl geeft aan dat je het vorige scherm te zien krijgt. 
+Scherm 1 is de home pagina, de interactie is dat de gebruiker op het hartje kan klikken. De blauwe cirkels geven aan waar er geklikt. Op het volgende scherm word het hartje rood de gebruiker weet dan dat het boek is toegevoegd aan de lijst. Scherm 3 zie je een popup van een leeslijst met boeken. De interactie is dat je weer op het kruisje drukt om de lijst weer te laten verdwijnen. De pijl geeft aan dat je het vorige scherm te zien krijgt. 
    
 ![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/724c438d-0cb9-404a-bb12-a218f8d6d7b7)
 
-Deze wire flow laat zien wat de interacties zijn bij een pop up:
+Deze wire flow laat zien wat de interacties zijn bij een pop up. De gebruiker klikt op een boek, er komt een pop up met meer informatie van het boek:
 ![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/4886bdaa-0de2-42b3-8224-37d27bad5687)
 
 
