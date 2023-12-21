@@ -19,7 +19,7 @@ Deze wire flow laat zien wat de interacties zijn bij een pop up. De gebruiker kl
 
 
 # Zero state-verbeterd(schets)
-Met de feedback van de zero state test heb een schets gemaakt met aanpassingen. Met deze aanpassingen is het voor gebruikers duidelijk waar ze zich bevinden op de pagina. 
+Met de feedback van de zero state test heb een schets gemaakt met aanpassingen. Op mijn site was het niet duidelijk voor de gebruiker waar je precies bent. Voor mij is het wel duidelijk dat je op de home pagina bent, maar voor een gebruiker die voor het eerst op de pagina komt is het nog onduidelijk. Mijn idee is dat ik naast het menu de naam van de huidige pagina neer zet. Nu is het voor gebruikers duidelijk waar ze zich bevinden op de pagina. 
 
 Zero state test : https://github.com/RukiyaTossou/fix-the-flow-interactive-website/wiki/Testen#zero-state-test
 
