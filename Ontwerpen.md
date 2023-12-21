@@ -30,6 +30,7 @@ Zero state test : https://github.com/RukiyaTossou/fix-the-flow-interactive-websi
 # User interface design 
 
 ## Keep users in control
+Eerst is de button grijs, dit is de feedforward voor de gebruiker. De gebruiker kan er op klikken.
 De button is nu rood, voor de gebruiker is dit de feedback. 
 
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/b25b4931-e58e-415e-9755-a9638514e270)
