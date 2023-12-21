@@ -10,7 +10,7 @@ Scherm 1 is de home pagina, de interactie is dat de gebruiker op het hartje kan 
    
 ![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/724c438d-0cb9-404a-bb12-a218f8d6d7b7)
 
-
+Deze wire flow laat zien wat de interacties zijn bij een pop up:
 ![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/4886bdaa-0de2-42b3-8224-37d27bad5687)
 
 
