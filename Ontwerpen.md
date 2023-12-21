@@ -5,6 +5,14 @@
 ![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/99e4359a-be42-411a-ab80-4862392ffc5c)
 ## Wire-flow
 
+![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/724c438d-0cb9-404a-bb12-a218f8d6d7b7)
+
+
+![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/4886bdaa-0de2-42b3-8224-37d27bad5687)
+
+
+
+
 # Zero state-verbeterd(schets)
 Met de feedback van de zero state test heb een schets gemaakt met aanpassingen. Met deze aanpassingen is het voor gebruikers duidelijk waar ze zich bevinden op de pagina. 
 
