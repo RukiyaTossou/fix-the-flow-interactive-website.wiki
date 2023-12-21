@@ -36,6 +36,7 @@
             </section>
 ``` 
 **JavaScript**
+
 *  Voor de pop up heb ik Java Script gebruik. Ik zet de hele section op display none en met JS zorg ik ervoor dat alles tevoorschijn komt met een click.
 ```
 let popup1 = document.getElementById("book-1");//afbeelding boek is book-1
