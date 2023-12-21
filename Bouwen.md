@@ -19,7 +19,9 @@
                     </p>
 ```
 
-* Achteraf heb ik nog een sectie toegevoegd om een popup te maken. 
+* Achteraf heb ik nog een sectie toegevoegd om een popup te maken.
+
+
 ```
  <section class="popup" id="popup1">
                         <button id="close">&times;</button>
@@ -33,6 +35,22 @@
                         </div>   
             </section>
 ``` 
+*  Voor de pop up heb ik Java Script gebruik. Ik zet de hele section op display none en met JS zorg ik ervoor dat alles tevoorschijn komt met een click.
+```
+let popup1 = document.getElementById("book-1");//afbeelding boek is book-1
+popup1.addEventListener('click', togglePopup);
+
+function togglePopup() {
+    let popup = document.getElementById("popup1");
+    if (popup.style.display === "none") {
+        popup.style.display = "block";
+    } else {
+        popup.style.display = "none";
+    }
+    
+}
+```
+
 * Als er een boek van de aanbevolen lijst wordt toegevoegd aan De favorieten lijst. Komt er een melding tevoorschijn, Ik heb een ` div ` gemaakt met daarin de tekts en de link. 
 ```
 <div class="melding"> 
