@@ -1,4 +1,11 @@
-# Zero state-verbeterd
+# inspiratie
+![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/854ff5f5-6d71-43fd-a99c-d11227ce9dca)
+
+# Figma schets
+![image](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/99e4359a-be42-411a-ab80-4862392ffc5c)
+## Wire-flow
+
+# Zero state-verbeterd(schets)
 Met de feedback van de zero state test heb een schets gemaakt met aanpassingen. Met deze aanpassingen is het voor gebruikers duidelijk waar ze zich bevinden op de pagina. 
 
 Zero state test : https://github.com/RukiyaTossou/fix-the-flow-interactive-website/wiki/Testen#zero-state-test
