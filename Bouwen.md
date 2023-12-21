@@ -22,7 +22,7 @@
                         </div>   
             </section>
 ``` 
-* Als er een boek van de aanbevolen lijst wordt toegevoegd aan De favorieten lijst. Komt er een melding tevoorschijn, Ik heb een` div `gemaakt met daarin de tekts en de link. 
+* Als er een boek van de aanbevolen lijst wordt toegevoegd aan De favorieten lijst. Komt er een melding tevoorschijn, Ik heb een ` div ` gemaakt met daarin de tekts en de link. 
 ```
 <div class="melding"> 
                <P> Je boek is toegevoegd aan je <span><a href="leeslijst.html">favorieten!</a></span></P> 
