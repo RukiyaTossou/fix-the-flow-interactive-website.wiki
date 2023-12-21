@@ -37,7 +37,7 @@
 ``` 
 **JavaScript**
 
-*  Voor de pop up heb ik Java Script gebruik. Ik zet de hele section op display none en met JS zorg ik ervoor dat alles tevoorschijn komt met een `click`.
+*  Voor de pop up heb ik Java Script gebruik. Ik zet de hele section op display none, met een JS if statement zorg ik ervoor dat alles tevoorschijn komt met een `click`. 
 ```
 let popup1 = document.getElementById("book-1");//afbeelding boek is book-1
 popup1.addEventListener('click', togglePopup);
@@ -53,7 +53,7 @@ function togglePopup() {
 }
 ```
 
-* Als er een boek van de aanbevolen lijst wordt toegevoegd aan De favorieten lijst. Komt er een melding tevoorschijn, Ik heb een ` div ` gemaakt met daarin de tekts en de link. 
+* Als er een boek van de aanbevolen lijst wordt toegevoegd aan De favorieten lijst. Komt er een melding tevoorschijn, Ik heb een ` div ` gemaakt met daarin de tekst en de link. 
 ```
 <div class="melding"> 
                <P> 
