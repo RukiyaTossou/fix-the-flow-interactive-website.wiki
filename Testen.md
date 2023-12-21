@@ -1,4 +1,6 @@
 # Micro-interactie testen
+Tijdens het bouwen ben ik gaan testen of de interacties duidelijk te vinden zijn voor de gebruiker. 
+
 **Taak** <br>
  Voeg een aanbevolen boek toe aan je favorieten lijst. 
 
