@@ -29,8 +29,6 @@ Ik heb aan een mede student 3 vragen gesteld:
 3. Waar kan ik naartoe?  
 
 Ik heb een issue gekregen met antwoord op de vragen.
-Met de feedback heb een schets gemaakt met de aanpassingen. 
-![Afbeelding van WhatsApp op 2023-12-20 om 11 24 33_153e2d43](https://github.com/RukiyaTossou/fix-the-flow-interactive-website/assets/114156045/aed82ec8-c2ad-42fa-829c-811be26f66c4)
 
 
 # Code testen
