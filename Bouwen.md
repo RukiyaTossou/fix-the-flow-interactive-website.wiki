@@ -9,8 +9,10 @@
 * De rest van de pagina bestaat uit 2 secties. De zoekbalk heb ik in een sectie gezet en de lijst met alle 'aanbevolen' boeken heb ik in een aparte sectie gezet.
 * De lijst met boeken hebben list items, de code daarvoor is voor elk item bijna het zelfde. Ik heb dus een `ul` met `li` items:
 ```
-<li class="li-book"  >
-                    <button class="btn-heart"  id="heartIcon1"><i class="fas fa-heart heart-outline"></i></button>
+        <li class="li-book">
+                    <button class="btn-heart"  id="heartIcon1">
+                        <i class="fas fa-heart heart-outline"></i>
+                    </button>
                     <img class="li-book-img" id="book-1" src="./image/book1 jack reacher.jpg" alt="book1">
                     <p class="genre">
                         De bezoeker
@@ -34,6 +36,8 @@
 * Als er een boek van de aanbevolen lijst wordt toegevoegd aan De favorieten lijst. Komt er een melding tevoorschijn, Ik heb een ` div ` gemaakt met daarin de tekts en de link. 
 ```
 <div class="melding"> 
-               <P> Je boek is toegevoegd aan je <span><a href="leeslijst.html">favorieten!</a></span></P> 
+               <P> 
+                 Je boek is toegevoegd aan je <span><a href="leeslijst.html">favorieten!</a></span>
+                </P> 
             </div>
 ```
